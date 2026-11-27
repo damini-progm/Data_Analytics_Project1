@@ -1,0 +1,14 @@
+name,id,department,city,designation,email,salary
+neha,101,HR,pune,,sonia@gmail.com,45000
+rahul,102,Finance,indore,manager,,60000
+anuj,103,HR,delhi,P.A,anuj@gmail.com,40000
+,104,IT,banglore,developer,dev@gmail.com,80000
+neha,101,HR,pune,,sonia@gmail.com,45000
+sonia,105,HR,pune,HR,neha@gmail.com,45000
+vikram,105,IT,delhi,AI enginner,,
+manoj,,Finance,,,,40000
+ravi,108,IT,banglore,Data scientist,ravi@gmail.com,50000
+priya,109,IT,delhi,Data analytics,priya@gmail.com,70000
+anushka,110,HR,delhi,,priya@gmail.com,45000
+,111,Finance,indore,relation manager,ved@gmail.com,
+ved,,IT,banglore,software developer,anuj@gmail.com,70000
